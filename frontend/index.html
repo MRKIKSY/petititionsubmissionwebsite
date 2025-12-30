@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Petition Submission – Eluyefa Chambers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <img src="image.jpg" alt="Eluyefa Chambers" class="header-image">
+
+      <h1>
+        Petition & Allegation Submission against Dr Ifeanyi Onukwubiri<br>
+        <span>TMT Travels and Tours Limited</span>
+      </h1>
+    </div>
+
+    <!-- INTRO TEXT -->
+    <p class="notice">
+      The individual named above is <strong>alleged</strong> to have committed acts
+      involving the collection of money for visa and travel-related services
+      without delivery of the promised services.
+      <br><br>
+      This form is provided for <strong>victims</strong> to submit their details and
+      supporting evidence relating to payments made to
+      <strong>TMT Travels and Tours Limited</strong>.
+    </p>
+
+    <!-- FORM -->
+    <form id="petitionForm" enctype="multipart/form-data">
+
+      <label>Full Name *</label>
+      <input type="text" name="full_name" required />
+
+      <label>Email Address *</label>
+      <input type="email" name="email" required />
+
+      <label>Phone Number *</label>
+      <input type="tel" name="phone" required />
+
+      <label>Date of Payment to TMT Travels and Tours Limited *</label>
+      <input type="date" name="payment_date" required />
+
+      <label>
+        Account Name Paid Into
+        <small>(e.g. TMT Travels and Tours Limited)</small>
+      </label>
+      <input type="text" name="account_name" />
+
+      <label>
+        Account Number Paid Into
+      </label>
+      <input type="text" name="account_number" />
+
+      <label>
+        Upload Proof of Payment
+        <small>(bank slip, transfer receipt, screenshots – multiple files allowed)</small>
+      </label>
+      <input
+        type="file"
+        name="proof"
+        accept=".jpg,.jpeg,.png,.pdf"
+        multiple
+        required
+      />
+
+      <button type="submit">Submit Allegation</button>
+    </form>
+
+    <div id="successMessage" class="hidden"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
